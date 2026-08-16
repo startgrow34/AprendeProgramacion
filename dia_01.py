@@ -14,12 +14,13 @@
 
 #segunda parte
 nombre = input("¿Cómo te llamas?")
-edad = input("¿Cuántos años tienes?")
+edad = int(input("¿Cuántos años tienes?"))
 lenguaje = input("¿Qué lenguaje quieres aprender?")
 meta = input("¿Cuál es tu meta?")
 
 print("Hola", nombre)
 print("Tienes", edad, "años")
+print("El proximo año tendras", edad + 1, "años")
 print("Excelente elección, vamos a aprender", lenguaje, "juntos")
 print("Tu meta es", meta)
 print("¡Mucho éxito en tu aprendizaje!")
